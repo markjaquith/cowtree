@@ -1,6 +1,6 @@
 ---
 const githubUrl = "https://github.com/markjaquith/cowtree";
-const pageUrl = "https://markjaquith.github.io/cowtree/";
+const pageUrl = Astro.site!.href;
 const socialImageUrl = `${pageUrl}social-card-v2.png`;
 const description =
   "Space-efficient Git worktrees on macOS using APFS copy-on-write clones.";
